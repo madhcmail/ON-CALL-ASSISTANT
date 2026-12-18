@@ -1,7 +1,12 @@
 # On-call assistant for a data pipeline
 
-Built in public, one stage per LinkedIn post. Each stage adds one idea from the
-AI Engineer course and stays runnable on its own.
+An AI on-call assistant for data pipelines. When a scheduled job fails, it
+investigates the way an on-call engineer would: it checks the run history, reads
+the logs, compares the failed run with the last good one, and explains the cause
+and a fix in plain English.
+
+It is read-only by design. It can look, but it can't restart, rerun or change
+anything without human approval.
 
 Running example: `orders_daily` fails at 3 AM because the upstream file switched
 `order_date` from `2026-12-17` to `17/12/2026`.
