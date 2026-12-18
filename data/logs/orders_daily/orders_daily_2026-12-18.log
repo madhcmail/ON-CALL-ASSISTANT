@@ -1,0 +1,10 @@
+2026-12-18 03:00:00 INFO  Starting orders_daily (run_id=orders_daily_2026-12-18)
+2026-12-18 03:00:02 INFO  Reading s3://raw/orders/orders_2026-12-17.csv
+2026-12-18 03:00:03 INFO  Header: order_id,customer_id,order_date,amount,currency
+2026-12-18 03:00:03 INFO  Sample order_date values: 17/12/2026, 17/12/2026, 17/12/2026
+2026-12-18 03:00:04 WARN  Upstream file size 9.8 MB (previous: 9.6 MB)
+2026-12-18 03:01:29 ERROR Failed to parse column order_date at row 1
+2026-12-18 03:01:29 ERROR ValueError: time data '17/12/2026' does not match format '%Y-%m-%d'
+2026-12-18 03:01:29 ERROR   File "jobs/orders_daily.py", line 42, in parse_dates
+2026-12-18 03:01:30 INFO  0 rows loaded into warehouse.orders
+2026-12-18 03:01:30 ERROR orders_daily finished: failed (exit code 1)

@@ -1,0 +1,3 @@
+2026-12-18 02:30:00 INFO  Starting customers_daily (run_id=customers_daily_2026-12-18)
+2026-12-18 02:33:51 INFO  Loaded 10518 rows into warehouse.customers
+2026-12-18 02:34:05 INFO  customers_daily finished: success

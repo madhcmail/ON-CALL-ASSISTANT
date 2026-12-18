@@ -1,0 +1,9 @@
+# Same stack as the course notebook (session3_RAG.ipynb)
+langchain-core>=1.0
+langchain-groq>=1.0
+langchain-openai>=1.0      # optional, if you set LLM_PROVIDER=openai
+python-dotenv>=1.0
+pytest>=8.0
+# Added in later stages:
+# langchain-text-splitters   (Stage 7, chunking)
+# langchain-huggingface sentence-transformers   (Stage 6, embeddings)

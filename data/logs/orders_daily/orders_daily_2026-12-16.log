@@ -1,0 +1,7 @@
+2026-12-16 03:00:00 INFO  Starting orders_daily (run_id=orders_daily_2026-12-16)
+2026-12-16 03:00:02 INFO  Reading s3://raw/orders/orders_2026-12-15.csv
+2026-12-16 03:00:03 INFO  Header: order_id,customer_id,order_date,amount,currency
+2026-12-16 03:00:03 INFO  Sample order_date values: 2026-12-15, 2026-12-15, 2026-12-15
+2026-12-16 03:04:41 INFO  Parsed 50402 rows, 0 rejected
+2026-12-16 03:06:58 INFO  Loaded 50402 rows into warehouse.orders (partition=2026-12-15)
+2026-12-16 03:07:28 INFO  orders_daily finished: success
